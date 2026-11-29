@@ -1,0 +1,95 @@
+{
+  "checked_on": "2026-11-30",
+  "note": "Sources for presentation labels updated or rechecked in this pass. Findings is a proceedings track, not a presentation award. Older labels without a new source are explicitly identified below. Existing 2026 ICLR and 2025 NeurIPS Oral labels and congratulations were already present. This is not a claim that every historical paper has an available official presentation record.",
+  "records": [
+    {
+      "publication": "/publication/xiao2025cat/",
+      "presentation": "Oral",
+      "newly_added": true,
+      "congratulations_to": "Aoran Xiao, Weihao Xuan",
+      "source": "https://eccv.ecva.net/virtual/2024/oral/1600"
+    },
+    {
+      "publication": "/publication/leng2023mitigating/",
+      "presentation": "Highlight",
+      "newly_added": true,
+      "congratulations_to": "Sicong Leng",
+      "source": "https://cvpr.thecvf.com/virtual/2024/poster/29205"
+    },
+    {
+      "publication": "/publication/huang2022masked/",
+      "presentation": "Spotlight",
+      "newly_added": true,
+      "congratulations_to": "Jiaxing Huang",
+      "source": "https://neurips.cc/virtual/2022/spotlight/65263"
+    },
+    {
+      "publication": "/publication/yu2021diverse/",
+      "presentation": "Oral",
+      "newly_added": true,
+      "congratulations_to": "Yingchen Yu",
+      "source": "https://yingchen001.github.io/"
+    },
+    {
+      "publication": "/publication/wu2020cascade/",
+      "presentation": "Oral",
+      "newly_added": true,
+      "congratulations_to": "Rongliang Wu",
+      "source": "https://zhanggongjie.github.io/"
+    },
+    {
+      "publication": "/publication/zhan2022auto/",
+      "presentation": "Oral",
+      "newly_added": false,
+      "congratulations_to": "Fangneng Zhan",
+      "source": "https://fnzhan.com/"
+    },
+    {
+      "publication": "/publication/xue2022language/",
+      "presentation": "Oral",
+      "newly_added": false,
+      "congratulations_to": "Chuhui Xue",
+      "note": "Existing site presentation label retained; this update adds congratulations and consistent formatting."
+    },
+    {
+      "publication": "/publication/zhan2022marginal/",
+      "presentation": "Oral",
+      "newly_added": false,
+      "congratulations_to": "Fangneng Zhan",
+      "source": "https://fnzhan.com/"
+    },
+    {
+      "publication": "/publication/yu2021wavefill/",
+      "presentation": "Oral",
+      "newly_added": false,
+      "congratulations_to": "Yingchen Yu",
+      "source": "https://yingchen001.github.io/"
+    },
+    {
+      "publication": "/publication/huang2021cross/",
+      "presentation": "Oral",
+      "newly_added": false,
+      "congratulations_to": "Jiaxing Huang",
+      "note": "Existing site presentation label retained; this update adds congratulations and consistent formatting."
+    },
+    {
+      "publication": "/publication/yang2020collaborative/",
+      "presentation": "Spotlight",
+      "newly_added": false,
+      "congratulations_to": "Siyuan Yang",
+      "source": "https://siyuan9446.github.io/"
+    },
+    {
+      "publication": "/publication/li2026redundancy/",
+      "presentation": "Findings",
+      "newly_added": false,
+      "source": "https://cvpr.thecvf.com/virtual/2026/poster/40789"
+    },
+    {
+      "publication": "/publication/leng2026mmr1/",
+      "presentation": "Findings",
+      "newly_added": false,
+      "source": "https://cvpr.thecvf.com/virtual/2026/poster/41396"
+    }
+  ]
+}
