@@ -231,6 +231,29 @@
       ],
       "pdf": "https://arxiv.org/abs/2403.18293",
       "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/nie2027temporal/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=uYmK-A0AAAAJ&citation_for_view=uYmK-A0AAAAJ:X5YyAB84Iw4C",
+      "verified_against": [
+        "https://doi.org/10.1016/j.patcog.2026.114930",
+        "https://arxiv.org/abs/2602.05215",
+        "https://niejiahao1998.github.io/"
+      ],
+      "pdf": "https://arxiv.org/abs/2602.05215",
+      "format": "locally_formatted",
+      "note": "Scholar lists 2026 and the author confirms September 2026 acceptance; the final publisher issue is March 2027, volume 183, Part B, article 114930. Citation and publication year follow the publisher."
+    },
+    {
+      "bibtex": "/publication/chen2026generalization/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=uYmK-A0AAAAJ&citation_for_view=uYmK-A0AAAAJ:Y9VhQm-5nPIC",
+      "verified_against": [
+        "https://doi.org/10.1016/j.patcog.2026.113187",
+        "https://arxiv.org/abs/2503.05204"
+      ],
+      "pdf": "https://arxiv.org/abs/2503.05204",
+      "format": "locally_formatted",
+      "note": "Author list follows the final journal publication and Scholar (four authors); the earlier arXiv preprint has an additional author."
     }
   ]
 }
