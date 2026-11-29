@@ -5,13 +5,41 @@
     <link>https://sg-vilab.github.io/event/</link>
       <atom:link href="https://sg-vilab.github.io/event/index.xml" rel="self" type="application/rss+xml" />
     <description>Resources</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Wed, 01 Dec 2021 16:00:00 +0000</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><language>en-us</language><lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://sg-vilab.github.io/media/icon_hu8f541cf365dc5e87274f84a6695d9263_15431_512x512_fill_lanczos_center_3.png</url>
       <title>Resources</title>
       <link>https://sg-vilab.github.io/event/</link>
     </image>
     
+    <item>
+      <title>CMM Benchmark for Multimodal Hallucination Evaluation</title>
+      <link>https://sg-vilab.github.io/event/cmm/</link>
+      <pubDate>Fri, 04 Oct 2024 00:00:00 +0000</pubDate>
+      <guid>https://sg-vilab.github.io/event/cmm/</guid>
+      <description>CMM evaluates hallucinations in large multimodal models across language, vision, and audio. It contains 1,200 curated video, audio, and video-audio samples with 2,400 newly annotated probing questions. The benchmark examines overreliance on individual modalities and spurious correlations between modalities. Media files, question annotations, and evaluation code are publicly available.</description>
+    </item>
+    <item>
+      <title>MMRel Benchmark for Multimodal Relation Understanding</title>
+      <link>https://sg-vilab.github.io/event/mmrel/</link>
+      <pubDate>Thu, 13 Jun 2024 00:00:00 +0000</pubDate>
+      <guid>https://sg-vilab.github.io/event/mmrel/</guid>
+      <description>MMRel is a multimodal relation-understanding benchmark with 22,500 question-answer pairs covering spatial, action, and comparative relations. It combines real and synthetic images, manually verified annotations, and adversarial examples with unusual inter-object relations. The released data support both evaluation and fine-tuning of multimodal large language models.</description>
+    </item>
+    <item>
+      <title>3D-OVS Dataset for 3D Open-Vocabulary Segmentation</title>
+      <link>https://sg-vilab.github.io/event/3d-ovs/</link>
+      <pubDate>Tue, 23 May 2023 00:00:00 +0000</pubDate>
+      <guid>https://sg-vilab.github.io/event/3d-ovs/</guid>
+      <description>The 3D-OVS dataset contains ten captured scenes with diverse objects and long-tail categories for open-vocabulary 3D segmentation. It provides multi-view RGB images, camera poses, object-class text descriptions, and manually annotated segmentation masks for test views. The data support reconstruction and evaluation of view-consistent segmentation with natural-language object descriptions.</description>
+    </item>
+    <item>
+      <title>SemanticSTF Dataset for Adverse-Weather Point Cloud Segmentation</title>
+      <link>https://sg-vilab.github.io/event/semanticstf/</link>
+      <pubDate>Mon, 03 Apr 2023 00:00:00 +0000</pubDate>
+      <guid>https://sg-vilab.github.io/event/semanticstf/</guid>
+      <description>SemanticSTF provides dense point-level semantic annotations for LiDAR scans captured in adverse weather, including rain, snow, and fog. The team re-annotated point clouds from the Seeing Through Fog (STF) dataset to support 3D semantic segmentation, domain adaptation, and domain generalization under challenging weather conditions. The release includes point clouds, semantic labels, and training, validation, and test splits.</description>
+    </item>
     <item>
       <title>Virtual Object Relighting (VOR) Dataset for Lighting Estimation Evaluation</title>
       <link>https://sg-vilab.github.io/event/example/</link>

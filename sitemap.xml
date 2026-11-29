@@ -18,7 +18,7 @@
     <lastmod>2021-08-04T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://sg-vilab.github.io/event/</loc>
-    <lastmod>2021-07-24T15:00:00+00:00</lastmod>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://sg-vilab.github.io/event/example/</loc>
     <lastmod>2021-07-24T15:00:00+00:00</lastmod>
@@ -245,5 +245,21 @@
     <loc>https://sg-vilab.github.io/categories/</loc>
   </url><url>
     <loc>https://sg-vilab.github.io/tags/</loc>
+  </url>
+  <url>
+    <loc>https://sg-vilab.github.io/event/cmm/</loc>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://sg-vilab.github.io/event/mmrel/</loc>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://sg-vilab.github.io/event/3d-ovs/</loc>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://sg-vilab.github.io/event/semanticstf/</loc>
+    <lastmod>2026-11-29T00:00:00+00:00</lastmod>
   </url>
 </urlset>
