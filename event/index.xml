@@ -13,6 +13,20 @@
     </image>
     
     <item>
+      <title>VideoSIAH Dataset for Long-Video Reasoning</title>
+      <link>https://sg-vilab.github.io/event/videosiah/</link>
+      <pubDate>Fri, 28 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>https://sg-vilab.github.io/event/videosiah/</guid>
+      <description>VideoSIAH is a long-video question-answering data suite introduced with LongVT. It supports learning and evaluating fine-grained video reasoning, where answering a question requires locating relevant evidence within a long video. The evaluation benchmark is curated through a semi-automatic pipeline with human validation. The project also releases training annotations and source media for supervised fine-tuning and reinforcement learning.</description>
+    </item>
+    <item>
+      <title>R1-VL-10K Dataset for Multimodal Reasoning</title>
+      <link>https://sg-vilab.github.io/event/r1-vl-10k/</link>
+      <pubDate>Wed, 16 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://sg-vilab.github.io/event/r1-vl-10k/</guid>
+      <description>R1-VL-10K is a multimodal reasoning training dataset released with R1-VL for reinforcement learning with Step-wise Group Relative Policy Optimization (StepGRPO). It provides image-based reasoning questions and annotations with extracted key reasoning steps, supporting step-wise reward computation. The public release includes the training annotations and corresponding images.</description>
+    </item>
+    <item>
       <title>CMM Benchmark for Multimodal Hallucination Evaluation</title>
       <link>https://sg-vilab.github.io/event/cmm/</link>
       <pubDate>Fri, 04 Oct 2024 00:00:00 +0000</pubDate>
