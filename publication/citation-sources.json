@@ -1,0 +1,236 @@
+{
+  "checked_on": "2026-11-29",
+  "note": "Google Scholar profile records were checked. Direct Scholar BibTeX export was unavailable. Entries are formatted locally from the checked metadata and primary sources, except where publisher_bibtex is specified. Final publisher metadata takes precedence over older preprint or Scholar metadata.",
+  "records": [
+    {
+      "bibtex": "/publication/xu2026budsplat/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:17ZO-CJnx_8C",
+      "verified_against": [
+        "https://arxiv.org/abs/2610.38278"
+      ],
+      "pdf": "https://arxiv.org/abs/2610.38278",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/liu2026agentnative/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:u3T1itk59dMC",
+      "verified_against": [
+        "https://arxiv.org/abs/2604.24658"
+      ],
+      "pdf": "https://arxiv.org/abs/2604.24658",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/yang2026paravt/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:oqD4_j7ulsYC",
+      "verified_against": [
+        "https://arxiv.org/abs/2605.20342"
+      ],
+      "pdf": "https://arxiv.org/abs/2605.20342",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/li2026todre/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:ukw-9cB-YDkC",
+      "verified_against": [
+        "https://arxiv.org/abs/2505.18757"
+      ],
+      "pdf": "https://arxiv.org/abs/2505.18757",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/xu2026avsplat/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:c1AJUTjuCtUC",
+      "verified_against": [
+        "https://arxiv.org/abs/2609.05925"
+      ],
+      "pdf": "https://arxiv.org/abs/2609.05925",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/li2026vlmie3d/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:sgsej9ZJWHMC",
+      "verified_against": [
+        "https://arxiv.org/abs/2607.21595"
+      ],
+      "pdf": "https://arxiv.org/abs/2607.21595",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/nie2026multiview/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:8VtEwCQfWZkC",
+      "verified_against": [
+        "https://arxiv.org/abs/2602.05217"
+      ],
+      "pdf": "https://arxiv.org/abs/2602.05217",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/yang2026longvt/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:PuOEWVtPfzwC",
+      "verified_against": [
+        "https://arxiv.org/abs/2511.20785v2"
+      ],
+      "pdf": "https://arxiv.org/abs/2511.20785",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/xing2026activation/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:BAanoTsO0WEC",
+      "verified_against": [
+        "https://arxiv.org/abs/2511.19972"
+      ],
+      "pdf": "https://arxiv.org/abs/2511.19972",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/li2026redundancy/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:eH23hyXCXa4C",
+      "verified_against": [
+        "https://arxiv.org/abs/2511.15098"
+      ],
+      "pdf": "https://arxiv.org/abs/2511.15098",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/leng2026mmr1/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:RfUwGJFMQ-0C",
+      "verified_against": [
+        "https://arxiv.org/abs/2509.21268",
+        "https://openaccess.thecvf.com/content/CVPR2026F/html/Leng_MMR1_Enhancing_Multimodal_Reasoning_with_Variance-Aware_Sampling_CVPRF_2026_paper.html"
+      ],
+      "pdf": "https://arxiv.org/abs/2509.21268",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/liu2026l3dr/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:v_tt_AnqfNMC",
+      "verified_against": [
+        "https://arxiv.org/abs/2602.19064"
+      ],
+      "pdf": "https://arxiv.org/abs/2602.19064",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/liu2026direction/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:M_lZXyI38BkC",
+      "verified_against": [
+        "https://arxiv.org/abs/2602.19063"
+      ],
+      "pdf": "https://arxiv.org/abs/2602.19063",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/liu2026rolling/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:R22Rs3tN8aoC",
+      "verified_against": [
+        "https://arxiv.org/abs/2509.25161"
+      ],
+      "pdf": "https://arxiv.org/abs/2509.25161",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/zhang2026spatial/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:q0uBw5dMOAkC",
+      "verified_against": [
+        "https://arxiv.org/abs/2603.06704"
+      ],
+      "pdf": "https://arxiv.org/abs/2603.06704",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/huang2025instruction/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:wyM6WWKXmoIC",
+      "verified_against": [
+        "https://link.springer.com/article/10.1007/s11263-025-02572-7",
+        "https://arxiv.org/abs/2312.16602",
+        "https://github.com/jingyi0000/Awesome-Visual-Instruction-Tuning"
+      ],
+      "pdf": "https://arxiv.org/abs/2312.16602",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/li2025h2ot/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:PlWzFYVEG4EC",
+      "verified_against": [
+        "https://arxiv.org/abs/2509.06956"
+      ],
+      "pdf": "https://arxiv.org/abs/2509.06956",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/lu2025mambatad/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:3A3nxV7CjKIC",
+      "verified_against": [
+        "https://arxiv.org/abs/2511.17929"
+      ],
+      "pdf": "https://arxiv.org/abs/2511.17929",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/xu2026musasplat/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:TGkaJS32XoUC",
+      "verified_against": [
+        "https://arxiv.org/abs/2512.07165"
+      ],
+      "pdf": "https://arxiv.org/abs/2512.07165",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/an2026kcm/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:NtCmTCuxid4C",
+      "verified_against": [
+        "https://ojs.aaai.org/index.php/AAAI/article/download/37216/41178"
+      ],
+      "pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/37216/41178",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/an2025alfar/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:U0iAMwwPxtsC",
+      "verified_against": [
+        "https://papers.nips.cc/paper_files/paper/2025/hash/34e1dbe95d34d7ebaf99b9bcaeb5b2be-Abstract-Conference.html",
+        "https://papers.nips.cc/paper_files/paper/31272-/bibtex"
+      ],
+      "pdf": "https://proceedings.neurips.cc/paper_files/paper/2025/file/34e1dbe95d34d7ebaf99b9bcaeb5b2be-Paper-Conference.pdf",
+      "format": "publisher_bibtex"
+    },
+    {
+      "bibtex": "/publication/pang2025evaluation/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:9shLKfS_uJEC",
+      "verified_against": [
+        "https://arxiv.org/abs/2509.16888"
+      ],
+      "pdf": "https://arxiv.org/abs/2509.16888",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/leng2025curse/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:nPTYJWkExTIC",
+      "verified_against": [
+        "https://arxiv.org/abs/2410.12787"
+      ],
+      "pdf": "https://arxiv.org/abs/2410.12787",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/zhao2025unimrseg/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:rLGzs9wiiwIC",
+      "verified_against": [
+        "https://arxiv.org/abs/2509.16170"
+      ],
+      "pdf": "https://arxiv.org/abs/2509.16170",
+      "format": "locally_formatted"
+    },
+    {
+      "bibtex": "/publication/karmanov2024efficient/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&user=uYmK-A0AAAAJ&citation_for_view=uYmK-A0AAAAJ:sJPMR1oEGYQC",
+      "verified_against": [
+        "https://openaccess.thecvf.com/content/CVPR2024/html/Karmanov_Efficient_Test-Time_Adaptation_of_Vision-Language_Models_CVPR_2024_paper.html",
+        "https://arxiv.org/abs/2403.18293"
+      ],
+      "pdf": "https://arxiv.org/abs/2403.18293",
+      "format": "locally_formatted"
+    }
+  ]
+}
