@@ -90,6 +90,20 @@
       "presentation": "Findings",
       "newly_added": false,
       "source": "https://cvpr.thecvf.com/virtual/2026/poster/41396"
+    },
+    {
+      "publication": "/publication/qiu2026reasoning/cite.bib",
+      "title": "Multimodal Reasoning with Explicit Reasoning Patterns and Rewards",
+      "presentation": "Findings",
+      "newly_added": true,
+      "source": "https://openaccess.thecvf.com/content/CVPR2026F/html/Qiu_Multimodal_Reasoning_with_Explicit_Reasoning_Patterns_and_Rewards_CVPRF_2026_paper.html"
+    },
+    {
+      "publication": "/publication/li2026stsmixer/cite.bib",
+      "title": "STS-Mixer: Spatio-Temporal-Spectral Mixer for 4D Point Cloud Video Understanding",
+      "presentation": "Findings",
+      "newly_added": true,
+      "source": "https://openaccess.thecvf.com/content/CVPR2026F/html/Li_STS-Mixer_Spatio-Temporal-Spectral_Mixer_for_4D_Point_Cloud_Video_Understanding_CVPRF_2026_paper.html"
     }
   ]
 }

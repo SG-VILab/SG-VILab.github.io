@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-11-29",
+  "checked_on": "2026-11-30",
   "note": "Google Scholar profile records were checked. Direct Scholar BibTeX export was unavailable. Entries are formatted locally from the checked metadata and primary sources, except where publisher_bibtex is specified. Final publisher metadata takes precedence over older preprint or Scholar metadata.",
   "records": [
     {
@@ -254,6 +254,26 @@
       "pdf": "https://arxiv.org/abs/2503.05204",
       "format": "locally_formatted",
       "note": "Author list follows the final journal publication and Scholar (four authors); the earlier arXiv preprint has an additional author."
+    },
+    {
+      "bibtex": "/publication/qiu2026reasoning/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:bXQfdp6S9ecC",
+      "verified_against": [
+        "https://openaccess.thecvf.com/content/CVPR2026F/html/Qiu_Multimodal_Reasoning_with_Explicit_Reasoning_Patterns_and_Rewards_CVPRF_2026_paper.html"
+      ],
+      "pdf": "https://openaccess.thecvf.com/content/CVPR2026F/papers/Qiu_Multimodal_Reasoning_with_Explicit_Reasoning_Patterns_and_Rewards_CVPRF_2026_paper.pdf",
+      "format": "publisher_bibtex",
+      "note": "BibTeX copied from the official CVF Findings proceedings."
+    },
+    {
+      "bibtex": "/publication/li2026stsmixer/cite.bib",
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=uYmK-A0AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=uYmK-A0AAAAJ:Kqc1aDSOPooC",
+      "verified_against": [
+        "https://openaccess.thecvf.com/content/CVPR2026F/html/Li_STS-Mixer_Spatio-Temporal-Spectral_Mixer_for_4D_Point_Cloud_Video_Understanding_CVPRF_2026_paper.html"
+      ],
+      "pdf": "https://arxiv.org/abs/2604.11637",
+      "format": "publisher_bibtex",
+      "note": "BibTeX copied from the official CVF Findings proceedings."
     }
   ]
 }
