@@ -1,0 +1,41 @@
+/* Featured acceptance announcements on the homepage and News list. */
+.card-simple.news-congrats {
+  padding: 22px 24px;
+  border: 1px solid #d7e4f2;
+  border-left: 5px solid #c68b22;
+  border-radius: 8px;
+  background: linear-gradient(120deg, #f0f6fd, #ffffff);
+  box-shadow: 0 4px 16px rgba(30, 64, 105, .07);
+}
+.news-congrats .news-congrats-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+.news-congrats .news-congrats-badge {
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: #fcecc7;
+  color: #744800;
+  font-size: .7rem;
+  font-weight: 700;
+}
+.news-congrats .news-congrats-badge i { margin-right: 6px; }
+.news-congrats .article-title { color: #183c65; line-height: 1.4; }
+.news-congrats .article-style { margin-top: 12px; }
+.news-congrats .news-congrats-paper { margin-bottom: 12px; line-height: 1.65; }
+.news-congrats .news-congrats-paper a { color: #205c9e; font-weight: 600; }
+.news-congrats .news-congrats-message { margin: 0; color: #80520a; font-weight: 600; }
+.dark .card-simple.news-congrats {
+  background: linear-gradient(120deg, #24354a, #282a36);
+  border-color: #45556b;
+  border-left-color: #e6b558;
+}
+.dark .news-congrats .article-title { color: #f0f5fc; }
+.dark .news-congrats .news-congrats-paper a { color: #a9d1ff; }
+.dark .news-congrats .news-congrats-message { color: #f2cd86; }
+.dark .news-congrats .news-congrats-badge { background: #4c3d22; color: #ffe1a6; }
+@media (max-width: 575px) {
+  .card-simple.news-congrats { padding: 18px 16px; }
+}
